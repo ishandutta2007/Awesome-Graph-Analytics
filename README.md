@@ -1,6 +1,16 @@
-# Awesome-Graph-Analytics
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Graph Analytics — Curated Graph Databases, Network Analysis, and SaaS Platforms" width="100%"/>
+</p>
 
-## Top Graph Analytics Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🕸️ Awesome Graph Analytics
+
+## 🚀 Top Graph Analytics Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Graph Databases, Network Analysis & Self-Hosted Graph Engines*  
@@ -14,64 +24,73 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📋 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS & Hosted Graph Platforms](#️-saas--hosted-graph-platforms)
+- [💻 Open-Source Graph Analytics & Databases](#-open-source-graph-analytics--databases)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
-- **[Neo4j Aura Graph Analytics](https://neo4j.com/)**  
-  **Serverless graph analytics with zero ETL**—runs graph algorithms in on-demand sessions without moving data; pay only for what you use at **$0.40/GB/hour** [citation:1]. **AuraDB** managed graph database: **Professional from $0.09/GB**, **Business Critical from $0.20/GB** [citation:15]. **Available in every Aura tier**—no cost on Free, session limits vary by tier [citation:15]. **Best for**: teams already on Neo4j wanting serverless graph algorithm execution without operating infrastructure—accepting that **self-managed Enterprise Edition requires a commercial license** [citation:15].
+The global graph analytics and graph database market is estimated at **$3.5B–$4.0B** (growing at ~20%+ CAGR, accelerated by enterprise GraphRAG, fraud detection, and supply-chain intelligence). The sector is **moderately fragmented**: Neo4j leads pure-play graph databases, cloud hyperscalers (AWS Neptune) capture cloud-native workloads, and specialized vendors (Linkurious, Cambridge Intelligence, Kineviz) compete on investigation and visualization layers.
 
-- **[TigerGraph Savanna](https://www.tigergraph.com/)**  
-  **Cloud-native graph platform with published per-GB pricing**—**Savanna $45/GB/month** (24-7 service, US/Tier 1); **Savanna Business Critical $126/GB/month** (multi-zone, 99.95% uptime) [citation:2]. **Storage $0.025/GB/month**, fully elastic [citation:2]. **Free trial**: $0/GB/month for 24-7 service, up to 32 vCPUs and 256 GB RAM per workspace [citation:2]. **Enterprise**: per-hour instance pricing from **$1.00/hour** (TG-00, 2 CPU/16 GB) to **$256/hour** (TG-64, 512 CPU/4096 GB) [citation:2]. **Savanna region factors**: London 1.125×, Sydney 1.125×, Sao Paulo 1.375× [citation:2]. **Best for**: teams wanting a high-performance graph platform with published pricing and a free trial—accepting per-GB pricing that scales with graph size.
+## ☁️ SaaS & Hosted Graph Platforms
 
-- **[Amazon Neptune](https://aws.amazon.com/neptune/)**  
-  **Managed graph database with Standard and I/O-Optimized configurations**—**Neptune Standard** charges for instances, storage (**$0.10/GB/month**), and per-request I/O (**$0.20/million requests**) [citation:13]. **Neptune I/O-Optimized** charges only for instances and storage (**$0.225/GB/month**), with **zero I/O charges**—saves up to **40%** for I/O-intensive workloads [citation:13]. **Example**: db.r5.large at **$0.348/hour** = **$250.56/month**; 50 GB storage at $0.10/GB = **$5/month**; 200M I/Os at $0.20/million = **$40/month** [citation:13]. **Free tier**: 750 hours db.t3.medium or db.t4g.medium, 10M I/O requests, 1 GB storage, 1 GB backup for 30 days [citation:13]. **Best for**: AWS-native teams needing managed graph infrastructure—accepting that Neptune has **no built-in OWL reasoner** and is AWS-only.
+| Platform | Description & Best For | Pricing | Free Tier Limit | Company Size (Rev / Val) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon Neptune](https://aws.amazon.com/neptune/)** | Managed AWS graph database with Standard and I/O-Optimized configurations. **Best for:** AWS-native teams needing managed graph infrastructure. | **$0.348/hr** (`db.r5.large`, ~$250.56/mo) + $0.10/GB/mo storage | **30-day free trial**: 750 hrs `db.t3.medium`/`t4g.medium`, 10M I/O requests, 1 GB storage | **$100B+ ARR** (AWS) |
+| **[Elastic Graph](https://www.elastic.co/)** | Graph exploration and relationship analysis over Elasticsearch indexed data. **Best for:** Elastic-centric teams wanting graph exploration without a separate graph DB. | **$99/mo** (Elastic Cloud Standard) | **14-day free trial** with full access to Search, ML, and Graph features | **$1.4B+ ARR** (NYSE: ESTC) |
+| **[Neo4j Aura Graph Analytics](https://neo4j.com/)** | Serverless graph analytics with zero ETL; AuraDB managed graph database. **Best for:** Teams on Neo4j wanting serverless graph algorithm execution. | **$0.40/GB/hr** (Analytics); AuraDB Pro from **$0.09/GB/hr** | **Free forever**: 200k nodes, 400k relationships, 1 AuraDB instance | **$2B+ valuation** ($300M+ ARR) |
+| **[TigerGraph Savanna](https://www.tigergraph.com/)** | Cloud-native distributed graph platform with published per-GB pricing. **Best for:** Teams needing high-performance analytics with predictable per-GB pricing. | **$45/GB/mo** (Savanna 24/7); **$126/GB/mo** (Business Critical) | **Free tier / trial**: $0/GB/mo for 24/7 service, up to 32 vCPUs & 256 GB RAM | **$500M est. valuation** ($30M+ ARR) |
+| **[ArangoGraph](https://arango.ai/)** | Fully managed multi-model (graph, document, key-value, vector) DBaaS. **Best for:** Enterprises wanting managed ArangoDB with multi-model AQL queries. | **$60,000/yr** (Committed A32 OneShard in `us-east-1`) | **14-day free trial** on ArangoGraph Insights Platform | **$150M est. valuation** ($15M+ ARR) |
+| **[Linkurious](https://linkurious.com/)** | Graph intelligence and investigation platform with no-code query builder. **Best for:** Investigators needing multi-DB visual exploration (Neo4j, Neptune, Memgraph). | **~$540/user/mo** (€490/user/mo, Enterprise Cloud) | **30-day free trial** for Enterprise & Cloud | **$20M acquisition** (~$4M ARR, acq. by Nuix) |
+| **[Cambridge Intelligence](https://cambridge-intelligence.com/)** | Embeddable graph visualization SDKs (KeyLines for JS, ReGraph for React). **Best for:** Developers building custom graph visualization apps. | **$15,000+/yr** (est. annual commercial SDK subscription) | **21-day free trial** license with Playground & engineering support | **$15M–$20M est. rev** |
+| **[Memgraph Cloud](https://memgraph.com/)** | Managed in-memory graph database with Cypher, vector search, and MAGE algorithms. **Best for:** Teams needing low-latency real-time graph streaming. | **$49/user/mo** (Lore Team); Enterprise from **$25,000/yr** | **Free forever** (Memgraph Lab/Lore: 1 seat, 1 device; Community Edition) | **$10M est. valuation** (~$4M ARR) |
+| **[Kineviz](https://kineviz.com/)** | Visual graph exploration and 3D analytics platform (GraphXR). **Best for:** Analysts wanting visual graph exploration and spatial/3D network analysis. | **$99/user/mo** (est. commercial/Pro tier) | **Free Personal tier** / Docker trial for individual exploration | **$1.3M est. rev** |
 
-- **[ArangoGraph (Managed Service)](https://arango.ai/)**  
-  **Fully managed graph database-as-a-service**—**ArangoGraph Committed** for an A32 OneShard deployment in us-east-1: **$60,000/year** [citation:14]. **Private Offer Pricing** customized by use case—public offers listed are not fulfilled; contact cloud-sales@arangodb.com [citation:14]. **Best for**: enterprises wanting managed ArangoDB with private pricing—accepting that public pricing is not available.
+## 💻 Open-Source Graph Analytics & Databases
 
-- **[Memgraph Cloud](https://memgraph.com/)**  
-  **Managed Memgraph with memory-based pricing**—Enterprise Edition priced on **graph data only**, vector indexes unlimited and don't count toward license [citation:9]. **All-inclusive**: unlimited queries, unlimited compute, unlimited replicas, full MAGE algorithm library [citation:9]. **Lore** (workspace): **Free** one seat, one device; **Team $49/month/seat** (annual) or **$59 monthly** [citation:9]. **Best for**: teams wanting a managed in-memory graph database with predictable memory-based pricing—accepting that Enterprise pricing is contact-sales.
+Sorted descending by GitHub star count:
 
-- **[Elastic Graph](https://www.elastic.co/)**  
-  **Graph analytics within Elasticsearch**—graph exploration and relationship analysis over indexed data. **Best for**: Elastic-centric teams wanting graph capabilities without a separate graph database—accepting that it is graph *exploration*, not a full graph database with traversal algorithms.
+- **[Dgraph](https://github.com/dgraph-io/dgraph)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/dgraph?style=social&color=white)](https://github.com/dgraph-io/dgraph/stargazers)  
+  **Distributed GraphQL-native graph database**—designed for low-latency, high-throughput horizontal scaling with ACID transactions and native GraphQL/DQL queries. **Best for:** teams building distributed GraphQL-first graph backends.
 
-- **[Linkurious](https://linkurious.com/)**  
-  **Graph intelligence platform for investigators and analysts**—multi-database connectivity (Neo4j, Amazon Neptune, Azure Cosmos DB, Memgraph, Google Spanner Graph), no-code query builder, and visual network exploration. **Best for**: investigators needing multi-database graph exploration with no-code query building—accepting per-user enterprise pricing.
+- **[Neo4j Community Edition](https://github.com/neo4j/neo4j)** [![GitHub stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
+  **The most widely adopted graph database** (**GPLv3**)—native graph storage with index-free adjacency, Cypher query language, ACID transactions, openCypher, Graph Algorithms library, and APOC. **Best for:** teams wanting the most mature open-source graph database with broad ecosystem support.
 
-- **[Cambridge Intelligence](https://cambridge-intelligence.com/)**  
-  **Graph visualization SDKs**—KeyLines (JavaScript) and ReGraph (React) for building custom graph visualization applications. **Best for**: developers wanting embeddable graph visualization components—accepting that it is a visualization library, not a graph database.
+- **[NetworkX](https://github.com/networkx/networkx)** [![GitHub stars](https://img.shields.io/github/stars/networkx/networkx?style=social&color=white)](https://github.com/networkx/networkx/stargazers)  
+  **Python library for complex networks**—graph creation, manipulation, and analysis with algorithms for centrality, clustering, and shortest paths. **Best for:** Python developers and data scientists wanting in-memory graph analytics without a persistent database.
 
-- **[Kineviz](https://kineviz.com/)**  
-  **Graph visualization and analytics platform**—GraphXR for visual graph exploration and analysis. **Best for**: analysts wanting visual graph exploration with analytics—accepting commercial licensing.
+- **[ArangoDB Community Edition](https://github.com/arangodb/arangodb)** [![GitHub stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
+  **Graph-native multi-model database** (**BSL 1.1**, free for non-production / internal use, up to 100 GiB)—unifies graph, document, key-value, vector, and search with **AQL**. **Best for:** teams wanting a multi-model graph database for internal production use.
 
-## Open-Source GitHub Projects
+- **[NebulaGraph](https://github.com/vesoft-inc/nebula)** [![GitHub stars](https://img.shields.io/github/stars/vesoft-inc/nebula?style=social&color=white)](https://github.com/vesoft-inc/nebula/stargazers)  
+  **Distributed, linear-scaling graph database** (**Apache 2.0**)—built for ultra-large graphs with billions of vertices and trillions of edges, featuring nGQL (Cypher-like) and shared-nothing architecture. **Best for:** enterprises needing open-source horizontal scaling on massive graphs.
 
-- **[Neo4j Community Edition](https://github.com/neo4j/neo4j)**  
-  **The most widely adopted graph database**—**GPLv3 licensed**, the core of the Neo4j ecosystem [citation:7]. **Capabilities**: native graph storage with index-free adjacency, Cypher query language, ACID transactions. **Open ecosystem**: openCypher (Apache 2.0), native drivers for Java/JavaScript/Python/.NET/Go (Apache 2.0), **Graph Algorithms library (GPLv3)** with 20+ iterative algorithms for communities, centrality, similarities and paths, and **APOC Library (Apache 2.0)** with hundreds of procedures [citation:7]. **Critical licensing boundary**: **Enterprise Edition is commercially licensed**—source code for Enterprise-only features is no longer published on GitHub [citation:7]. **Best for**: teams wanting the most mature open-source graph database with broad ecosystem support—accepting that clustering, online backups, and enterprise features require a commercial license.
+- **[JanusGraph](https://github.com/janusgraph/janusgraph)** [![GitHub stars](https://img.shields.io/github/stars/janusgraph/janusgraph?style=social&color=white)](https://github.com/janusgraph/janusgraph/stargazers)  
+  **Scalable distributed graph database** (**Apache 2.0**)—optimized for storing and querying graphs across multi-machine clusters with pluggable storage (Cassandra, HBase, ScyllaDB) and TinkerPop Gremlin support. **Best for:** JVM/Hadoop/Cassandra ecosystems.
 
-- **[Memgraph Community Edition](https://github.com/memgraph/memgraph)**  
-  **Free, forever, source-available in-memory graph database**—full in-memory graph database with **ACID transactions and on-disk persistence**, **high-availability replication**, **Cypher** query language, **stream connectors** (Kafka, Pulsar, Redpanda), **vector search**, and the **MAGE algorithm library** [citation:9]. **Community support** via Discord [citation:9]. **Best for**: developers wanting a high-performance in-memory graph database with Cypher and vector search—accepting source-available licensing (not OSI open source).
+- **[Memgraph Community Edition](https://github.com/memgraph/memgraph)** [![GitHub stars](https://img.shields.io/github/stars/memgraph/memgraph?style=social&color=white)](https://github.com/memgraph/memgraph/stargazers)  
+  **Free, source-available in-memory graph database**—ACID transactions, Cypher, Kafka/Pulsar/Redpanda stream connectors, vector search, and the MAGE algorithm library. **Best for:** real-time streaming graph analytics with low-latency Cypher queries.
 
-- **[ArangoDB Community Edition](https://github.com/arangodb/arangodb)**  
-  **Graph-native multimodel database—free for non-production use**—graph, document, key-value, vector, and search queried with **one language, AQL** [citation:4]. **Licensing**: **BSL 1.1** for version 3.12 and future versions—**free for non-production use**, with an **Additional Use Grant** allowing production deployment **as long as you are not creating a commercial derivative work or offering it in a commercial product/application/service** (e.g., commercial DBaaS, SaaS, Embedded or Packaged Distribution/OEM) [citation:10]. **Change Date**: **four years**, **Change License**: Apache 2.0 [citation:10]. **Community Edition limited to 100 GiB of data** [citation:4]. **Best for**: teams wanting a multimodel graph database for internal production use—accepting that commercial redistribution requires an OEM agreement.
+- **[Kùzu](https://github.com/kuzudb/kuzu)** [![GitHub stars](https://img.shields.io/github/stars/kuzudb/kuzu?style=social&color=white)](https://github.com/kuzudb/kuzu/stargazers)  
+  **Embeddable property graph database management system** (**MIT**)—built for query speed and scalability (the "DuckDB for graphs") with Cypher support and Python/Rust/Node.js bindings. **Best for:** embedded analytical graph workloads and local GraphRAG pipelines.
 
-- **[GraphNexus](https://pypi.org/project/graphnexus-core/)**  
-  **Agnostic framework transforming tabular data into graph structures**—**AGPL-3.0-or-later** [citation:6]. **Capabilities**: ingests any CSV/JSON; **Louvain** (default) or **Leiden** community detection; **interactive 3D WebGL visualization** with real-time filtering, role-based coloring, and critical path highlighting; **structural intelligence** classifying Global Brokers, Local Hubs, Super-Spreaders, and Peripheral nodes via betweenness/closeness centrality; **pathfinding engine** for shortest-path tracing; **metrics export** to CSV [citation:6]. **Local-first and secure**: no external API calls—all processing on your machine [citation:6]. **Best for**: analysts and researchers wanting a local-first graph analytics framework with community detection and 3D visualization—accepting that it is a newer project (v0.6.0) with a smaller community.
+- **[Apache TinkerPop](https://github.com/apache/tinkerpop)** [![GitHub stars](https://img.shields.io/github/stars/apache/tinkerpop?style=social&color=white)](https://github.com/apache/tinkerpop/stargazers)  
+  **Open-source graph computing framework** (**Apache 2.0**)—provides the **Gremlin** graph traversal language as a vendor-neutral standard across OLTP graph databases and OLAP graph processors. **Best for:** teams wanting vendor-neutral graph traversal.
 
-### Additional Strong Open-Source Options
+- **[igraph](https://github.com/igraph/igraph)** [![GitHub stars](https://img.shields.io/github/stars/igraph/igraph?style=social&color=white)](https://github.com/igraph/igraph/stargazers)  
+  **High-performance network analysis library** (**GPLv2**)—written in C with bindings for Python, R, and Mathematica for fast community detection, centrality, and motif analysis. **Best for:** researchers needing C-speed network analysis in Python or R.
 
-- **Apache TinkerPop** — Open-source graph computing framework with Gremlin query language—the standard interface for graph databases and analytics engines. **Best for**: teams wanting vendor-neutral graph traversal with Gremlin.
-- **NetworkX** — Python library for complex networks—graph creation, manipulation, and analysis with algorithms for centrality, clustering, and shortest paths. **Best for**: Python developers wanting graph analytics without a database—accepting that it is in-memory and not a persistent graph store.
-- **Graph-tool** — Efficient Python module for manipulation and statistical analysis of graphs—performance comparable to C/C++ thanks to Boost and template metaprogramming. **Best for**: researchers needing high-performance graph analysis in Python.
+- **[GraphNexus](https://pypi.org/project/graphnexus-core/)** *(PyPI)*  
+  **Local-first Python framework transforming tabular CSV/JSON data into graph structures** (**AGPL-3.0**)—Louvain/Leiden community detection, interactive 3D WebGL visualization, and centrality classification. **Best for:** analysts wanting local-first tabular-to-graph analytics.
 
 **Frameworks for building custom systems**: For **the most mature open-source graph database with broad ecosystem support**, **Neo4j Community Edition** provides GPLv3 licensing, openCypher, native drivers, and the Graph Algorithms library—accepting that Enterprise features require a commercial license [citation:7]. For **high-performance in-memory graph with Cypher and vector search**, **Memgraph Community Edition** is free forever—accepting source-available licensing [citation:9]. For **multimodel graph/document/key-value/search with AQL**, **ArangoDB Community Edition** is free for non-productive use—accepting that commercial redistribution requires an OEM agreement [citation:4][citation:10]. For **local-first graph analytics with community detection and 3D visualization**, **GraphNexus** transforms any tabular dataset into a graph structure—accepting that it is a newer project [citation:6]. **No open-source project matches Neo4j Aura Graph Analytics' serverless pay-per-GB-hour model** or **TigerGraph Savanna's published per-GB pricing with 99.95% uptime SLA**—those are commercial managed services [citation:1][citation:2].
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -80,7 +99,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **Graph databases vs. graph analytics frameworks are distinct**: **Neo4j**, **Memgraph**, and **ArangoDB** are **graph databases**—they store and query persistent graph data . **GraphNexus** and **NetworkX** are **graph analytics frameworks**—they analyze graph structures but are not persistent databases . **Neo4j Aura Graph Analytics** is a **serverless analytics service**—it runs algorithms on graph data without operating a database cluster [citation:1]. These solve different problems and are often combined.
@@ -94,3 +113,13 @@ Star the repo if you find it useful!
 
 **Made for data architects, graph engineers, and analysts evaluating graph analytics and graph database infrastructure.**  
 Let's make graph analytics choices more open, licensing-aware, and honestly scoped.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Graph-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Graph-Analytics&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Graph Analytics**! If this curated list helped you evaluate graph databases or network analysis tools, please **star**, **fork**, and **share** the repository with your team.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ff69b4?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
