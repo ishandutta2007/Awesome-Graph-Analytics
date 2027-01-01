@@ -53,36 +53,36 @@ The global graph analytics and graph database market is estimated at **$3.5B–$
 
 ## 💻 Open-Source Graph Analytics & Databases
 
-Sorted descending by GitHub star count:
+Sorted descending by GitHub Stars_Count:
 
-- **[Dgraph](https://github.com/dgraph-io/dgraph)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/dgraph?style=social&color=white)](https://github.com/dgraph-io/dgraph/stargazers)  
+- **[Dgraph](https://github.com/dgraph-io/dgraph)** [![GitHub_Stars](https://img.shields.io/github/stars/dgraph-io/dgraph?style=social&color=white)](https://github.com/dgraph-io/dgraph/stargazers)  
   **Distributed GraphQL-native graph database**—designed for low-latency, high-throughput horizontal scaling with ACID transactions and native GraphQL/DQL queries. **Best for:** teams building distributed GraphQL-first graph backends.
 
-- **[Neo4j Community Edition](https://github.com/neo4j/neo4j)** [![GitHub stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
+- **[Neo4j Community Edition](https://github.com/neo4j/neo4j)** [![GitHub_Stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
   **The most widely adopted graph database** (**GPLv3**)—native graph storage with index-free adjacency, Cypher query language, ACID transactions, openCypher, Graph Algorithms library, and APOC. **Best for:** teams wanting the most mature open-source graph database with broad ecosystem support.
 
-- **[NetworkX](https://github.com/networkx/networkx)** [![GitHub stars](https://img.shields.io/github/stars/networkx/networkx?style=social&color=white)](https://github.com/networkx/networkx/stargazers)  
+- **[NetworkX](https://github.com/networkx/networkx)** [![GitHub_Stars](https://img.shields.io/github/stars/networkx/networkx?style=social&color=white)](https://github.com/networkx/networkx/stargazers)  
   **Python library for complex networks**—graph creation, manipulation, and analysis with algorithms for centrality, clustering, and shortest paths. **Best for:** Python developers and data scientists wanting in-memory graph analytics without a persistent database.
 
-- **[ArangoDB Community Edition](https://github.com/arangodb/arangodb)** [![GitHub stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
+- **[ArangoDB Community Edition](https://github.com/arangodb/arangodb)** [![GitHub_Stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
   **Graph-native multi-model database** (**BSL 1.1**, free for non-production / internal use, up to 100 GiB)—unifies graph, document, key-value, vector, and search with **AQL**. **Best for:** teams wanting a multi-model graph database for internal production use.
 
-- **[NebulaGraph](https://github.com/vesoft-inc/nebula)** [![GitHub stars](https://img.shields.io/github/stars/vesoft-inc/nebula?style=social&color=white)](https://github.com/vesoft-inc/nebula/stargazers)  
+- **[NebulaGraph](https://github.com/vesoft-inc/nebula)** [![GitHub_Stars](https://img.shields.io/github/stars/vesoft-inc/nebula?style=social&color=white)](https://github.com/vesoft-inc/nebula/stargazers)  
   **Distributed, linear-scaling graph database** (**Apache 2.0**)—built for ultra-large graphs with billions of vertices and trillions of edges, featuring nGQL (Cypher-like) and shared-nothing architecture. **Best for:** enterprises needing open-source horizontal scaling on massive graphs.
 
-- **[JanusGraph](https://github.com/janusgraph/janusgraph)** [![GitHub stars](https://img.shields.io/github/stars/janusgraph/janusgraph?style=social&color=white)](https://github.com/janusgraph/janusgraph/stargazers)  
+- **[JanusGraph](https://github.com/janusgraph/janusgraph)** [![GitHub_Stars](https://img.shields.io/github/stars/janusgraph/janusgraph?style=social&color=white)](https://github.com/janusgraph/janusgraph/stargazers)  
   **Scalable distributed graph database** (**Apache 2.0**)—optimized for storing and querying graphs across multi-machine clusters with pluggable storage (Cassandra, HBase, ScyllaDB) and TinkerPop Gremlin support. **Best for:** JVM/Hadoop/Cassandra ecosystems.
 
-- **[Memgraph Community Edition](https://github.com/memgraph/memgraph)** [![GitHub stars](https://img.shields.io/github/stars/memgraph/memgraph?style=social&color=white)](https://github.com/memgraph/memgraph/stargazers)  
+- **[Memgraph Community Edition](https://github.com/memgraph/memgraph)** [![GitHub_Stars](https://img.shields.io/github/stars/memgraph/memgraph?style=social&color=white)](https://github.com/memgraph/memgraph/stargazers)  
   **Free, source-available in-memory graph database**—ACID transactions, Cypher, Kafka/Pulsar/Redpanda stream connectors, vector search, and the MAGE algorithm library. **Best for:** real-time streaming graph analytics with low-latency Cypher queries.
 
-- **[Kùzu](https://github.com/kuzudb/kuzu)** [![GitHub stars](https://img.shields.io/github/stars/kuzudb/kuzu?style=social&color=white)](https://github.com/kuzudb/kuzu/stargazers)  
+- **[Kùzu](https://github.com/kuzudb/kuzu)** [![GitHub_Stars](https://img.shields.io/github/stars/kuzudb/kuzu?style=social&color=white)](https://github.com/kuzudb/kuzu/stargazers)  
   **Embeddable property graph database management system** (**MIT**)—built for query speed and scalability (the "DuckDB for graphs") with Cypher support and Python/Rust/Node.js bindings. **Best for:** embedded analytical graph workloads and local GraphRAG pipelines.
 
-- **[Apache TinkerPop](https://github.com/apache/tinkerpop)** [![GitHub stars](https://img.shields.io/github/stars/apache/tinkerpop?style=social&color=white)](https://github.com/apache/tinkerpop/stargazers)  
+- **[Apache TinkerPop](https://github.com/apache/tinkerpop)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/tinkerpop?style=social&color=white)](https://github.com/apache/tinkerpop/stargazers)  
   **Open-source graph computing framework** (**Apache 2.0**)—provides the **Gremlin** graph traversal language as a vendor-neutral standard across OLTP graph databases and OLAP graph processors. **Best for:** teams wanting vendor-neutral graph traversal.
 
-- **[igraph](https://github.com/igraph/igraph)** [![GitHub stars](https://img.shields.io/github/stars/igraph/igraph?style=social&color=white)](https://github.com/igraph/igraph/stargazers)  
+- **[igraph](https://github.com/igraph/igraph)** [![GitHub_Stars](https://img.shields.io/github/stars/igraph/igraph?style=social&color=white)](https://github.com/igraph/igraph/stargazers)  
   **High-performance network analysis library** (**GPLv2**)—written in C with bindings for Python, R, and Mathematica for fast community detection, centrality, and motif analysis. **Best for:** researchers needing C-speed network analysis in Python or R.
 
 - **[GraphNexus](https://pypi.org/project/graphnexus-core/)** *(PyPI)*  
