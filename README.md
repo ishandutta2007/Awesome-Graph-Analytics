@@ -1,6 +1,6 @@
 # Awesome-Graph-Analytics
 
-# Top Graph Analytics Ecosystem
+## Top Graph Analytics Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Graph Databases, Network Analysis & Self-Hosted Graph Engines*  
